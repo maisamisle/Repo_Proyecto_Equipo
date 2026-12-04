@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nacer en Gaza — Sobrevivir en una red sanitaria que desaparece</title>
+    <meta
+      name="description"
+      content="Reportaje web documental sobre cómo la destrucción y el debilitamiento de la infraestructura sanitaria en Gaza afectan el nacimiento y la supervivencia infantil."
+    />
+    <meta property="og:title" content="Nacer en Gaza — Sobrevivir en una red sanitaria que desaparece" />
+    <meta
+      property="og:description"
+      content="Reportaje web documental sobre cómo la destrucción y el debilitamiento de la infraestructura sanitaria en Gaza afectan el nacimiento y la supervivencia infantil."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <!-- 1. TÍTULO Y SUBTÍTULO -->
+      <header class="block-title" aria-labelledby="main-title">
+        <h1 id="main-title">Nacer en Gaza</h1>
+        <div class="byline-slot">
+          <p class="byline-text">Sobrevivir en una red sanitaria que desaparece</p>
+        </div>
+      </header>
+
+      <!-- 2. CARRUSEL FOTOGRÁFICO -->
+      <section class="block-carousel" aria-label="Galería fotográfica documental">
+        <div class="carousel-stage">
+          <div class="carousel-collage-accent" aria-hidden="true"></div>
+          <div id="carousel-track" class="carousel-track">
+            <figure class="carousel-slide">
+              <img
+                src="/assets/aistudio/image_ee3a5a80.png"
+                alt="Palestinos avanzando entre charcos de agua de lluvia en el campamento de Jabalia bajo un cielo invernal"
+                referrerpolicy="no-referrer"
+              />
+            </figure>
+            <figure class="carousel-slide">
+              <img
+                src="/assets/aistudio/image_b0606f44.png"
+                alt="Hombre herido trasladado en camilla tras ataque al hospital Bautista Al-Ahli"
+                referrerpolicy="no-referrer"
+              />
+            </figure>
+            <figure class="carousel-slide">
+              <img
+                src="/assets/aistudio/image_c4ea2f45.png"
+                alt="Niñas dentro de una ambulancia tras un ataque a un hospital"
+                referrerpolicy="no-referrer"
+              />
+            </figure>
+            <figure class="carousel-slide">
+              <img
+                src="/assets/aistudio/image_a4f75914.png"
+                alt="Mujer arrodillada junto a tumbas dañadas entre escombros en la Franja de Gaza"
+                referrerpolicy="no-referrer"
+              />
+            </figure>
+          </div>
+
+          <button
+            type="button"
+            id="carousel-prev"
+            class="carousel-nav carousel-nav--prev"
+            aria-label="Imagen anterior"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            id="carousel-next"
+            class="carousel-nav carousel-nav--next"
+            aria-label="Siguiente imagen"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <div class="carousel-footer">
+          <p id="carousel-caption" class="carousel-caption"></p>
+          <div class="carousel-controls-meta">
+            <span id="carousel-counter" class="carousel-counter">01 / 04</span>
+            <div class="carousel-dots" role="tablist" aria-label="Seleccionar fotografía">
+              <button
+                type="button"
+                class="carousel-dot"
+                role="tab"
+                aria-selected="true"
+                aria-label="Fotografía 1"
+              ></button>
+              <button
+                type="button"
+                class="carousel-dot"
+                role="tab"
+                aria-selected="false"
+                aria-label="Fotografía 2"
+              ></button>
+              <button
+                type="button"
+                class="carousel-dot"
+                role="tab"
+                aria-selected="false"
+                aria-label="Fotografía 3"
+              ></button>
+              <button
+                type="button"
+                class="carousel-dot"
+                role="tab"
+                aria-selected="false"
+                aria-label="Fotografía 4"
+              ></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. INTRODUCCIÓN + CITA CON FLECHA ROJA -->
+      <article class="prose-panel" aria-label="Introducción del reportaje">
+        <div class="prose-body">
+          <p class="prose-lead">
+            Nacer en Gaza se ha convertido en una experiencia atravesada por la destrucción. Desde octubre de 2023, los ataques israelíes, el desplazamiento de la población y las restricciones al ingreso de suministros han afectado la infraestructura y los servicios esenciales del territorio. Entre ellos, la red hospitalaria, que enfrenta cierres, evacuaciones y dificultades para mantener la atención médica. En una Franja devastada por el genocidio, sobrevivir comienza a ser una posibilidad cada vez más difícil incluso antes de nacer.
+          </p>
+          <div class="prose-bridge">
+            <svg
+              class="prose-bridge-arrow"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="square"
+              stroke-linejoin="miter"
+              aria-hidden="true"
+            >
+              <path d="M4 3v9h11" vector-effect="non-scaling-stroke"></path>
+              <polyline points="11 8 15 12 11 16" vector-effect="non-scaling-stroke"></polyline>
+            </svg>
+            <p>
+              &ldquo;En Gaza se está produciendo un genocidio documentado y en desarrollo&rdquo;.
+              <strong>Francesca Albanese, relatora especial de la ONU para los territorios palestinos.</strong>
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. SUBTÍTULO 1: 419 DÍAS SIN UN HOSPITAL -->
+      <section class="block-subtitle" aria-labelledby="subtitle-419-dias">
+        <h2 id="subtitle-419-dias">419 días sin un hospital</h2>
+      </section>
+
+      <article class="prose-panel" aria-label="419 días sin un hospital">
+        <div class="prose-body">
+          <p class="prose-lead">
+            El hospital pediátrico Al-Ranteesi Al-Naser, en Ciudad de Gaza, permaneció cerrado durante 419 días. Cerró el 9 de noviembre de 2023 y su reapertura quedó registrada el 1 de enero de 2025. Más de un año sin funcionar como establecimiento de atención.
+          </p>
+          <p>
+            No fue el único. El hospital Beit Hanoun registró un cierre de 562 días y el hospital geriátrico Wafa, de 564 días.
+          </p>
+          <p>
+            Esto no solo implica edificios dañados, sino también pacientes que perdieron un lugar donde recibir atención, familias obligadas a buscar alternativas y una población que depende de una red sanitaria que se cae a pedazos.
+          </p>
+          <p>
+            Para dimensionar esta situación, analizamos 748 registros de incidentes que afectaron a 41 hospitales de Gaza entre octubre de 2023 y octubre de 2025. La crisis no se limita a los ataques directos, sino que también está marcada por interrupciones prolongadas que dificultan mantener la atención médica.
+          </p>
+        </div>
+      </article>
+
+      <!-- 5. VISUALIZACIÓN INTERACTIVA DE HOSPITALES -->
+      <section aria-label="Evolución interactiva de ataques y cierres en hospitales de Gaza">
+        <article class="chart-panel">
+          <div id="hospital-loading" class="chart-status">
+            Cargando base de datos de ataques a hospitales…
+          </div>
+          <div id="hospital-error" class="chart-status chart-status--error is-hidden"></div>
+
+          <div id="hospital-content" class="is-hidden">
+            <div class="chart-header">
+              <div class="chart-kpi-strip">
+                <div class="kpi-item">
+                  <span id="kpi-total-attacks" class="kpi-value kpi-value--red">0</span>
+                  <span class="kpi-label">Incidentes</span>
+                </div>
+                <div class="kpi-item">
+                  <span id="kpi-closures" class="kpi-value kpi-value--red">0</span>
+                  <span class="kpi-label">Cierres efectivos</span>
+                </div>
+                <div class="kpi-item">
+                  <span id="kpi-affected-hospitals" class="kpi-value">0</span>
+                  <span class="kpi-label">Hospitales afectados</span>
+                </div>
+                <div class="kpi-meta-inline">
+                  <strong id="kpi-heavy-attacks">0</strong>
+                  con armas pesadas o fuego · Base total: <span id="kpi-total-records">0</span> registros
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-controls" aria-label="Línea de tiempo cronológica">
+              <div class="timeline-top-row">
+                <div class="timeline-date-readout">
+                  <span id="timeline-date-readout">31 de octubre de 2023</span>
+                  <span class="timeline-dot-sep" aria-hidden="true">·</span>
+                  <span id="timeline-year-readout" class="timeline-year-muted">Año 2023</span>
+                </div>
+
+                <div
+                  id="timeline-year-btns"
+                  class="timeline-year-btns"
+                  role="group"
+                  aria-label="Saltar al cierre de cada año"
+                ></div>
+              </div>
+
+              <div class="timeline-slider-row">
+                <button
+                  type="button"
+                  id="timeline-play-btn"
+                  class="timeline-play-btn"
+                  aria-pressed="false"
+                  aria-label="Reproducir evolución mensual"
+                >
+                  <svg
+                    id="icon-play"
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                    style="margin-left: 1px"
+                  >
+                    <polygon points="6 3 20 12 6 21 6 3"></polygon>
+                  </svg>
+                  <svg
+                    id="icon-pause"
+                    class="is-hidden"
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <rect x="6" y="4" width="4" height="16"></rect>
+                    <rect x="14" y="4" width="4" height="16"></rect>
+                  </svg>
+                </button>
+
+                <button
+                  type="button"
+                  id="timeline-reset-btn"
+                  class="timeline-play-btn"
+                  aria-label="Reiniciar línea de tiempo a octubre de 2023"
+                  title="Volver al inicio (octubre 2023)"
+                >
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+                    <path d="M3 3v5h5"></path>
+                  </svg>
+                </button>
+
+                <input
+                  type="range"
+                  id="timeline-slider"
+                  class="timeline-slider"
+                  step="86400000"
+                  aria-label="Seleccionar mes y año entre octubre de 2023 y octubre de 2025"
+                />
+              </div>
+
+              <div id="timeline-ticks" class="timeline-ticks"></div>
+            </div>
+
+            <div class="hospital-stage-col">
+              <div class="hospital-stage-frame">
+                <div id="hospital-fallback" class="hospital-stage-fallback is-hidden">
+                  <span id="hospital-fallback-text">Estado hospitalario</span>
+                </div>
+                <img
+                  src="/src/assets/images/hospital_stage_intact_1795722274607.jpg"
+                  alt="Hospital en la Franja de Gaza intacto y en funcionamiento al inicio del período"
+                  referrerpolicy="no-referrer"
+                  class="hospital-stage-img"
+                />
+                <img
+                  src="/src/assets/images/hospital_same_s2_1795722448193.jpg"
+                  alt="El mismo hospital con ventanas destruidas, marcas de explosiones, grietas y humo en el techo"
+                  referrerpolicy="no-referrer"
+                  class="hospital-stage-img"
+                />
+                <img
+                  src="/src/assets/images/hospital_same_s3_1795722449497.jpg"
+                  alt="El mismo hospital bajo bombardeo intenso, con incendios activos, humo denso y colapso del techo superior"
+                  referrerpolicy="no-referrer"
+                  class="hospital-stage-img"
+                />
+                <img
+                  src="/src/assets/images/hospital_same_s4_1795722449262.jpg"
+                  alt="El mismo hospital con colapso estructural severo de la torre central y el ala derecha"
+                  referrerpolicy="no-referrer"
+                  class="hospital-stage-img"
+                />
+                <img
+                  src="/src/assets/images/hospital_same_s5_clean_1795722695268.jpg"
+                  alt="El mismo hospital completamente desplomado y reducido a una montaña de escombros y varillas retorcidas"
+                  referrerpolicy="no-referrer"
+                  class="hospital-stage-img"
+                />
+              </div>
+            </div>
+
+            <div class="hospital-breakdown-col">
+              <div class="hospital-breakdown-head">
+                <h3 class="hospital-breakdown-title">Desglose por categoría de ataque</h3>
+                <span id="breakdown-count" class="hospital-breakdown-count">0 registros</span>
+              </div>
+              <div id="hbar-grid" class="hbar-grid"></div>
+            </div>
+
+            <footer class="chart-source">
+              <span>Fuente: Fleury, M., &amp; Labrecque, É. V. (2026)</span>
+              <span id="chart-source-summary" class="chart-source-meta">
+                748 registros · 41 centros sanitarios
+              </span>
+            </footer>
+          </div>
+        </article>
+      </section>
+
+      <!-- 6. SUBTÍTULO 2: UN HOSPITAL NO NECESITA QUEDAR DESTRUIDO PARA DEJAR DE ATENDER -->
+      <section class="block-subtitle" aria-labelledby="subtitle-sin-destruccion">
+        <h2 id="subtitle-sin-destruccion">Un hospital no necesita quedar destruido para dejar de atender</h2>
+      </section>
+
+      <article class="prose-panel" aria-label="Un hospital no necesita quedar destruido para dejar de atender">
+        <div class="prose-body">
+          <p class="prose-lead">
+            De los 748 incidentes registrados, 288 corresponden a violencia con armas pesadas, fuego o agentes químicos. Sin embargo, otros 202 están relacionados con obstrucciones en la prestación de servicios sanitarios. También se documentaron órdenes de evacuación, asedios y violencia contra trabajadores y pacientes.
+          </p>
+          <p>
+            La diferencia importa. Un hospital puede seguir en pie, pero quedarse sin combustible, medicamentos o condiciones de seguridad para atender.
+          </p>
+          <p>
+            En mayo de 2025, la Organización Mundial de la Salud (OMS) advirtió que solo 19 de los 36 hospitales de Gaza permanecían operativos y que al menos el 94% presentaba daños o había sido destruido.
+          </p>
+          <p>
+            Donde antes había un hospital al que acudir, hoy puede haber kilómetros de distancia y puertas cerradas. Para una madre, eso significa enfrentar un parto sin saber dónde será atendida. Por otra parte, para un recién nacido prematuro, implica comenzar su vida sin los cuidados que necesita para sobrevivir.
+          </p>
+        </div>
+      </article>
+
+      <!-- 7. SUBTÍTULO 3: NACER MÁS, VIVIR MENOS -->
+      <section class="block-subtitle" aria-labelledby="subtitle-nacer-mas">
+        <h2 id="subtitle-nacer-mas">Nacer más, vivir menos</h2>
+      </section>
+
+      <section class="charts-duo-grid" aria-label="Gráficos comparativos de natalidad y mortalidad">
+        <article class="vega-card" aria-label="Tasa de natalidad: Israel vs. Ribera Occidental y Gaza (2023-2024)">
+          <div
+            id="chart-natality"
+            class="vega-embed-host"
+            role="region"
+            aria-label="Tasa de natalidad: Israel vs. Ribera Occidental y Gaza (2023-2024)"
+          ></div>
+        </article>
+        <article class="vega-card" aria-label="Mortalidad comparada: Israel vs. Palestina (2023-2024)">
+          <div
+            id="chart-mortality"
+            class="vega-embed-host"
+            role="region"
+            aria-label="Mortalidad comparada: Israel vs. Palestina (2023-2024)"
+          ></div>
+        </article>
+      </section>
+
+      <article class="prose-panel" aria-label="Nacer más, vivir menos">
+        <div class="prose-body">
+          <p class="prose-lead">
+            En 2023, según la Oficina Central de Estadísticas de Israel, el país contaba con 9,8 millones de habitantes, casi el doble de los 5,4 millones de personas que vivían en todo el Estado de Palestina y cerca de cuatro veces la población de la Franja de Gaza (2,2 millones).
+          </p>
+          <p>
+            Esta asimetría resalta al comparar las estimaciones de mortalidad neonatal de UNICEF para 2023 y 2024: mientras Israel registra cerca de una quinta parte de las muertes estimadas para Palestina, en el territorio palestino —con una población casi dos veces menor que la israelí y más de cuatro veces más pequeña si se aísla Gaza— murieron cerca de cinco veces más niños.
+          </p>
+          <p>
+            El contraste se repite en la tasa bruta de natalidad: mientras Palestina registra casi 10 nacimientos más por cada 1.000 habitantes que el promedio mundial, Israel —con casi el doble de población— se mantiene alineado con la media global.
+          </p>
+        </div>
+      </article>
+
+      <!-- 8. SUBTÍTULO 4: LLEGAR AL MUNDO EN MEDIO DE UNA EMERGENCIA -->
+      <section class="block-subtitle" aria-labelledby="subtitle-emergencia">
+        <h2 id="subtitle-emergencia">Llegar al mundo en medio de una emergencia</h2>
+      </section>
+
+      <article class="prose-panel" aria-label="Llegar al mundo en medio de una emergencia">
+        <div class="prose-body">
+          <p class="prose-lead">
+            Durante el primer semestre de 2025 se registraron aproximadamente 17.000 nacimientos en Gaza, frente a los 29.000 del mismo período de 2022. La disminución fue cercana al 41%, según cifras del Ministerio de Salud palestino recogidas por UNFPA.
+          </p>
+          <p>
+            En esos seis meses también se informaron más de 2.600 abortos espontáneos, 1.460 nacimientos prematuros y más de 1.600 bebés con bajo peso al nacer.
+          </p>
+          <p>
+            Los recién nacidos que presentan complicaciones necesitan atención especializada, incubadoras, oxígeno y vigilancia médica permanente. Pero ¿cómo recibir esos cuidados cuando los hospitales que deberían entregarlos permanecen cerrados o funcionan con recursos limitados?
+          </p>
+          <p>
+            UNRWA ha intentado mantener la atención primaria mediante centros de salud, puntos médicos y equipos móviles. Sin embargo, estos esfuerzos se han visto limitados por los bloqueos y las restricciones impuestas por Israel al ingreso de ayuda humanitaria. Según la Oficina de Coordinación de Asuntos Humanitarios de la ONU (OCHA), entre enero y junio de 2025 hubo 78 días de bloqueo total, durante los cuales se impidió la entrada de suministros humanitarios y comerciales a Gaza. La asistencia humanitaria, incluso cuando logra ingresar, no puede reemplazar una red hospitalaria que necesita suministros, combustible y condiciones estables para funcionar.
+          </p>
+        </div>
+      </article>
+
+      <!-- 9. SUBTÍTULO 5 + VISUALIZACIÓN: 2.124 BEBÉS FALLECIDOS -->
+      <section class="block-subtitle" aria-labelledby="subtitle-bebes">
+        <h2 id="subtitle-bebes">2.124 bebés fallecidos</h2>
+      </section>
+
+      <section class="split-feature-grid" aria-label="Visualización de 2.124 bebés y crónica">
+        <article
+          class="babies-card"
+          aria-label="Cada punto representa a un bebé de 0 a 1 año: 2.124 en total"
+        >
+          <div
+            id="chart-babies"
+            class="vega-embed-host"
+            role="region"
+            aria-label="Cada punto representa a un bebé de 0 a 1 año: 2.124 en total"
+          ></div>
+        </article>
+
+        <article class="prose-panel split-prose-col" aria-label="Texto editorial junto al gráfico de bebés">
+          <div class="prose-body">
+            <p class="prose-lead">
+              El 7 de octubre de 2023, tras el ataque encabezado por Hamás contra Israel, el gobierno israelí inició una ofensiva militar a gran escala sobre la Franja de Gaza. Desde entonces, el Ministerio de Salud de Gaza ha reportado la muerte de 2.124 bebés menores de dos años, según los registros recopilados por Tech for Palestine.
+            </p>
+            <p>
+              Los primeros datos incluidos en la base corresponden a noviembre de 2023. Para entonces, menos de un mes después del inicio de la ofensiva, ya se habían registrado 525 fallecimientos de niños de este rango etario, equivalentes al 24,72% del total representado en la visualización.
+            </p>
+            <p>
+              En los meses siguientes, la población palestina enfrentó desplazamientos masivos y nuevas operaciones militares. En mayo de 2024, las fuerzas israelíes iniciaron su ofensiva terrestre en Rafah, mientras que durante agosto se intensificaron los desplazamientos hacia el sur de la Franja. Estos movimientos ocurrieron en un territorio donde las condiciones de atención médica ya estaban profundamente deterioradas.
+            </p>
+            <p>
+              La visualización también refleja una interrupción en la disponibilidad de información. Durante el cese al fuego iniciado en enero de 2025, Tech for Palestine no pudo acceder a nuevos reportes de fallecimientos del Ministerio de Salud de Gaza. Por eso, los 608 casos agrupados en ese período no corresponden necesariamente a muertes ocurridas durante esos meses, sino a registros acumulados tras casi siete meses sin actualizaciones. En ese intervalo también se produjo el hallazgo de cuerpos y, en marzo, se reanudaron los bombardeos israelíes.
+            </p>
+            <p>
+              Mayo de 2026 es el último mes que aparece en la base de datos. De este modo, los 2.124 fallecimientos registrados no representan el total de bebés muertos durante toda la ofensiva, sino los casos que fue posible documentar dentro del período y las fuentes consideradas.
+            </p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- 10. TRANSICIÓN A NEGRO + MURO DE NOMBRES -->
+    <section class="memorial-band" aria-labelledby="memorial-heading">
+      <div class="memorial-inner">
+        <h2 class="memorial-heading" id="memorial-heading">
+          Las infancias que el genocidio apagó...
+        </h2>
+        <ul
+          id="names-wall"
+          class="names-wall-columns"
+          aria-label="Registro completo de nombres de niños y niñas de 0 a 1 año"
+        ></ul>
+        <p class="memorial-heading memorial-closing">
+          Han pasado más de 3 años y el genocidio continúa arrebatando vidas en Gaza.
+        </p>
+        <footer class="colophon">
+          <span>Reportaje de Vicente Brante, Jorge Labarca y Maisa Misle</span>
+          <span class="colophon-meta">
+            <span>Narración Gráfica de No Ficción, Segundo Semestre 2026</span>
+            <span aria-hidden="true">·</span>
+            <a
+              href="https://github.com/maisamisle/Repo_Proyecto_Equipo"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="colophon-link"
+            >
+              https://github.com/maisamisle/Repo_Proyecto_Equipo
+            </a>
+          </span>
+        </footer>
+      </div>
+    </section>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
